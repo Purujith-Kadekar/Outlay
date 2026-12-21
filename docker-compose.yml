@@ -1,0 +1,11 @@
+services:
+  outlay:
+    build: .
+    ports:
+      - "4000:4000"
+    volumes:
+      - outlay-data:/data   # database, receipt photos and OCR language data
+    restart: unless-stopped
+
+volumes:
+  outlay-data:

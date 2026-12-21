@@ -1,0 +1,6 @@
+node_modules/
+dist/
+# Your receipts and database stay on your machine, never in git.
+data/
+.DS_Store
+*.log
